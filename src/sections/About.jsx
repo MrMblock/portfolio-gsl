@@ -61,7 +61,7 @@ const About = () => {
             <img src="assets/hello.gif" alt="grid-1" className="w-full sm:h-[276px] h-fit object-contain" />
             <div>
               <p className="grid-headtext">Bonjour <span className="waving-hand">👋</span></p>
-              <p className="grid-subtext">Je suis étudiant en développement web</p>
+              <p className="grid-subtext">Je suis Gabriel Saint-Louis, passionné par le développement informatique.</p>
             </div>
           </div>
         </div>
@@ -71,7 +71,7 @@ const About = () => {
             <img src="assets/grid-2.png" alt="grid-2" className="w-full sm:h-[276px] h-fit object-contain" />
             <div>
               <p className="grid-headtext">Tech Stack</p>
-              <p className="grid-subtext">Je me spécialise dans une variété de langages et de frameworks différents</p>
+              <p className="grid-subtext">Je maîtrise une large palette de langages et frameworks pour répondre à vos besoins</p>
             </div>
           </div>
         </div>
@@ -92,8 +92,8 @@ const About = () => {
               />
             </div>
             <div>
-              <p className="grid-headtext">Je suis flexible au niveau des horaires et des lieux de travail.</p>
-              <p className="grid-subtext">J'habite à 45m de Paris.</p><br />
+              <p className="grid-headtext">Disponible et flexible pour vos projets</p>
+              <p className="grid-subtext">Basé en région parisienne, je travaille en remote ou sur site selon vos besoins.</p><br />
               <button onClick={handlePlay} className="w-full mt-10 bg-white text-black py-2 px-4 rounded-xl font-bold">Musique ?</button>
             </div>
           </div>
@@ -104,7 +104,7 @@ const About = () => {
             <img src="assets/grid3.png" alt="grid-3" className="w-full sm:h-[266px] h-fit object-contain" />
             <div>
               <p className="grid-headtext">Ma passion pour le développement</p>
-              <p className="grid-subtext">J'aime résoudre des problèmes et construire des choses par le biais du code. J'aime explorer de nouvelles technologies et améliorer mes compétences.</p>
+              <p className="grid-subtext">Je transforme vos idées en solutions digitales performantes. Chaque projet est une opportunité de créer quelque chose d'unique et d'impactant.</p>
             </div>
           </div>
         </div>
@@ -128,13 +128,13 @@ const About = () => {
           <img src="/assets/nujabes.png" alt="Nujabes" className="sm:h-44 h-20 mb-4 rotate" />
           <p className="font-bold text-white text-center">{currentSong.name}</p>
           <div className="flex justify-between sm:gap-32 gap-10 items-center mt-7">
-            <button className="arrow-btn" onClick={() => handleNavigation("previous")}> 
+            <button className="arrow-btn" onClick={() => handleNavigation("previous")}>
               <img src="/assets/left-arrow.png" alt="Left Arrow" className="w-4 h-4" />
             </button>
             <button className="arrow-btn" onClick={handleStop}>
               <img src="/assets/stop.png" className="h-4" />
             </button>
-            <button className="arrow-btn" onClick={() => handleNavigation("next")}> 
+            <button className="arrow-btn" onClick={() => handleNavigation("next")}>
               <img src="/assets/right-arrow.png" alt="Right Arrow" className="w-4 h-4" />
             </button>
           </div>

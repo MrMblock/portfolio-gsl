@@ -6,23 +6,23 @@ export const navLinks = [
   },
   {
     id: 2,
-    name: 'A propos',
+    name: 'À propos de moi',
     href: '#about',
   },
   {
     id: 3,
-    name: 'Experience',
+    name: 'Mes réalisations',
     href: '#work',
   },
 
 ];
 
 export const myProjects = [
-   {
+  {
     title: 'Les Pages Afrocarib',
     desc: "Pilotage du développement d’une plateforme dédiée à l’entrepreneuriat et à la culture afro‑caribéenne : création de profils, gestion de contenu et intégration de paiements/analytics. Encadrement technique des juniors pour assurer une diffusion portée et durable.",
     subdesc:
-      'Plateforme complète avec Django et Bootstrap.',
+      'Plateforme complète avec React et Hono.',
     href: 'https://lespagesafrocarib.com',
     texture: '/textures/project/project6.mp4',
     logo: '/assets/pagesafro.png',
@@ -31,17 +31,17 @@ export const myProjects = [
       border: '0.2px solid black',
       boxShadow: '0px 0px 60px 0px black',
     },
-    spotlight: '/assets/spotlight5.png',
+    spotlight: '/assets/spotlight1.png',
     tags: [
       {
         id: 1,
-        name: 'Django',
-        path: '/assets/django.svg',
+        name: 'React.js',
+        path: '/assets/react.svg',
       },
       {
         id: 2,
-        name: 'Bootstrap',
-        path: '/assets/bootstrap.png',
+        name: 'Hono',
+        path: '/assets/hono.webp',
       },
       {
         id: 3,
@@ -51,17 +51,44 @@ export const myProjects = [
     ],
   },
   {
-    title: 'Projet Citoyen - IPSSI',
-    desc: "Un projet qui synthétise notre étude sur la place des femmes dans la prise de désicion financière au sein du couple. Au sein d'un couple, l'accès aux ressources et la prise de décision restent des marqueurs forts des rapports de genre. Cette étude met en lumière les progrès, mais aussi les resistances qui freinent encore une véritable égalité.",
+    title: 'SKEM Aménagement',
+    desc: "Conception et développement d'une plateforme Wordpress avec intégration MatterPort pour une expérience immersive et interactive. Interface utilisateur intuitive et responsive, permettant aux utilisateurs de naviguer facilement et de trouver facilement les informations pertinentes.",
     subdesc:
-      'Plateforme complète avec Vite.js + React, Tailwind CSS et GSAP.',
-    href: 'https://projet-ipssi.vercel.app',
-    texture: '/textures/project/project1.mp4',
-    logo: '/assets/citoyen.png',
+      'Plateforme Wordpress, integration MatterPort',
+    href: 'https://skem-amenagement.com',
+    texture: '/textures/project/skem.mp4',
+    logo: '/assets/skem.png',
     logoStyle: {
       backgroundColor: 'black',
       border: '0.2px solid black',
       boxShadow: '0px 0px 60px 0px black',
+    },
+    spotlight: '/assets/spotlight3.png',
+    tags: [
+      {
+        id: 1,
+        name: 'Wordpress',
+        path: '/assets/wordpress.png',
+      },
+      {
+        id: 2,
+        name: 'MatterPort',
+        path: '/assets/matterport.png',
+      },
+    ],
+  },
+  {
+    title: 'K Intensive Training Club',
+    desc: "Conception et développement du site vitrine d'une salle de fitness. Développement fonctionnel d'un tableau de bord admin et d'un système de gestion de réservation.",
+    subdesc:
+      'Stack moderne : Vite.js + React et Tailwind CSS.',
+    href: 'https://kintensivetrainingclub.fr',
+    texture: '/textures/project/k.mp4',
+    logo: '/assets/k.png',
+    logoStyle: {
+      backgroundColor: 'red',
+      border: '0.2px solid red',
+      boxShadow: '0px 0px 60px 0px red',
     },
     spotlight: '/assets/spotlight1.png',
     tags: [
@@ -80,48 +107,72 @@ export const myProjects = [
         name: 'Vite.js',
         path: '/assets/vitejs.png',
       },
+    ],
+  },
+
+  {
+    title: 'Xora',
+    desc: "Développement d'une landing page SaaS moderne pour un éditeur vidéo alimenté par l'IA. Interface immersive avec système de tarification dynamique, FAQ interactive et témoignages clients animés.",
+    subdesc:
+      'React, Tailwind CSS, animations avancées, design SaaS',
+    href: 'https://xorra.vercel.app',
+    texture: '/textures/project/xora.mp4',
+    logo: '/assets/xora.svg',
+    logoStyle: {
+      backgroundColor: '#1E1E2E',
+      border: '0.2px solid #6366F1',
+      boxShadow: '0px 0px 60px 0px #6366F14D',
+    },
+    spotlight: '/assets/spotlight4.png',
+    tags: [
       {
-        id: 4,
-        name: 'GSAP',
-        path: '/assets/gsap.svg',
+        id: 1,
+        name: 'React.js',
+        path: '/assets/react.svg',
+      },
+      {
+        id: 2,
+        name: 'TailwindCSS',
+        path: 'assets/tailwindcss.png',
+      },
+      {
+        id: 3,
+        name: 'Framer Motion',
+        path: '/assets/framer.svg',
       },
     ],
   },
   {
-    title: 'Chatou Futsal',
-    desc: "Le site de Chatou Futsal est une plateforme conviviale, offrant des informations sur les horaires d’entraînement, les événements, et les résultats des compétitions. Il permet aux utilisateurs  de suivre les actualités, et de s'inscrire à des séances d'essai via une interface responsive, adaptée à tous les appareils.",
+    title: 'Karaïjet',
+    desc: "Développement complet du site vitrine d'une base nautique en Guadeloupe. Création de plugins WordPress sur mesure permettant la gestion des réservations multi-activités : jet-ski, bateaux, bouées tractées, quads et plus encore.",
     subdesc:
-      'Elementor, avec des plugins PHP et ScoreNCo',
-    href: 'https://chatoufutsal.fr',
-    texture: '/textures/project/project2.mp4',
-    logo: '/assets/chatou.png',
+      'WordPress, plugins PHP personnalisés, système de réservation',
+    href: 'https://karaijet.com',
+    texture: '/textures/project/karai.mp4',
+    logo: '/assets/karaijet.avif',
     logoStyle: {
-      backgroundColor: '#13202F',
-      border: '0.2px solid #17293E',
-      boxShadow: '0px 0px 60px 0px #2F6DB54D',
+      backgroundColor: '#0EA5E9',
+      border: '0.2px solid #0284C7',
+      boxShadow: '0px 0px 60px 0px #0EA5E94D',
     },
     spotlight: '/assets/spotlight2.png',
     tags: [
       {
         id: 1,
-        name: 'Elemenor',
-        path: '/assets/elementor.png',
+        name: 'WordPress',
+        path: '/assets/wordpress.png',
       },
       {
         id: 2,
         name: 'PHP',
         path: 'assets/php.svg',
       },
-      {
-        id: 3,
-        name: 'ScoreNCo',
-        path: '/assets/scorenco.png',
-      },
     ],
   },
+
   {
-    title: 'Mon Portfolio',
-    desc: "J'ai développé un projet interactif avec Three.js, React et Tailwind CSS pour afficher des modèles 3D animés. L'interface permet une exploration fluide des objets 3D et des animations, avec une gestion réactive des composants et un design moderne et responsive. Ce projet met en valeur mes compétences en développement frontend et en 3D web.",
+    title: 'Portfolio 3D Interactif',
+    desc: "Création d'une vitrine professionnelle immersive utilisant les dernières technologies web 3D. Expérience utilisateur unique avec modèles 3D animés, transitions fluides et design responsive.",
     subdesc:
       'ThreeJS (react-three), Vite.js (React) et TailwindCSS',
     href: 'https://gabriel-saintlouis.com',
@@ -176,8 +227,8 @@ export const workExperiences = [
     id: 1,
     name: 'Axone Conseils',
     pos: 'Tech Lead',
-    duration: "1er Octobre 2025 - Aujourd'hui",
-    title: "Tech lead sur le développement d’un logiciel de gestion de paie et comptabilité, j’assure la conception et la mise en œuvre de l’architecture web et mobile avec React.js, Django et PostgreSQL.",
+    duration: "Octobre 2025 - Présent",
+    title: "Direction technique du développement d'un logiciel SaaS de gestion de paie et comptabilité. Architecture full-stack moderne (Next.js, PostgreSQL, Docker) avec déploiement cloud et CI/CD.",
     icon: '/assets/axone conseils.png',
     animation: 'flip',
   },
@@ -185,17 +236,17 @@ export const workExperiences = [
     id: 2,
     name: 'Les Pages Afrocarib',
     pos: 'Lead Developer',
-    duration: "Mai 2025 - Aujourd'hui",
-    title: "Pilotage du développement d’une plateforme dédiée à l’entrepreneuriat et à la culture afro‑caribéenne : architecture full‑stack (React, Django), création de profils, gestion de contenu et intégration de paiements/analytics. Encadrement technique des juniors pour assurer une diffusion portée et durable.",
+    duration: "Mai 2025 - Présent",
+    title: "Pilotage complet du développement d'une marketplace communautaire : architecture full-stack scalable (React, Hono), système de paiements sécurisé, analytics avancés. Management d'une équipe de développeurs juniors.",
     icon: '/assets/pagesafro.png',
     animation: 'dance',
   },
   {
     id: 3,
     name: 'Akerva',
-    pos: 'Stagiaire Cybersécurité',
+    pos: 'Consultant Cybersécurité',
     duration: 'Mai 2024 - Octobre 2024',
-    title: "Participation à des pentests web, contre-audits, élaboration de matrices de sécurité. Ce stage m'a permis d'acquérir des compétences clés réutilisables dans ma carrière de développeur.",
+    title: "Réalisation de pentests web et audits de sécurité pour des clients grands comptes. Élaboration de matrices de risques et recommandations techniques. Expertise sécurité intégrée à ma pratique de développement.",
     icon: '/assets/akerva.png',
     animation: 'taunt'
   },
