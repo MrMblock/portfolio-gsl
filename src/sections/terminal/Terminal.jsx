@@ -15,7 +15,17 @@ const initialFS = {
 function getDir(fs, path) {
   let dir = fs;
   for (const p of path) {
-    if (typeof dir[p] === "object") dir = dir[p];
+function getDir(fs, path) {
+  let dir = fs;
+  for (const p of path) {
+    if (Object.prototype.hasOwnProperty.call(dir, p) && typeof dir[p] === "object" && dir[p] !== null) {
+      dir = dir[p];
+    } else {
+      return null;
+    }
+  }
+  return dir;
+}
     else return null;
   }
   return dir;
