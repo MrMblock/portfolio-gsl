@@ -14,11 +14,11 @@ const About = () => {
   const handleCopy = () => {
     navigator.clipboard.writeText('gabriel.saintlouis99@gmail.com');
     setHasCopied(true);
+  const handleCopy = () => {
+    navigator.clipboard.writeText('gabriel.saintlouis99@gmail.com');
+    setHasCopied(true);
     setTimeout(() => setHasCopied(false), 2000);
   };
-
-  const handlePlay = () => {
-    console.log('Musique button clicked');
     setPlay(true);
     setTimeout(() => {
       if (audioRef.current) {
